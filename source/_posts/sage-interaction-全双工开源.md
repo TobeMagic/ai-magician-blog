@@ -1,7 +1,7 @@
 ---
 title: "Sage-Interaction 全双工开源"
 date: "2026-12-03 01:07:46"
-updated: "2026-12-04 01:04:11"
+updated: "2026-12-06 01:33:27"
 permalink: "posts/2026/12/03/sage-interaction-全双工开源/"
 canonical_url: "https://tobemagic.github.io/ai-magician-blog/posts/2026/12/03/sage-interaction-全双工开源/"
 article_id: "83a79e8c-7d3f-4c30-b182-b43b6762e3f3"
